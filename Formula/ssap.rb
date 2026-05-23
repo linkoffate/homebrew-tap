@@ -5,7 +5,6 @@ class Ssap < Formula
   sha256 "f33b818cc492122174b3ad9ec24964e26ae66b655df774e24c1db0b3e52e52ed"
   license "MIT"
 
-  depends_on xcode: ["15.0", :build]
   depends_on :macos
 
   def install
