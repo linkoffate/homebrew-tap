@@ -1,8 +1,8 @@
 class Ssap < Formula
   desc "Lightweight macOS screenshot organizer with auto-sort and tagging"
   homepage "https://github.com/linkoffate/ssap"
-  url "https://github.com/linkoffate/ssap/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "f33b818cc492122174b3ad9ec24964e26ae66b655df774e24c1db0b3e52e52ed"
+  url "https://github.com/linkoffate/ssap/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "1b9626cbb3375d405040998153eb3d43b65f3f3c6481b882ba6b8244eec00289"
   license "MIT"
 
   depends_on :macos
@@ -10,10 +10,6 @@ class Ssap < Formula
   def install
     system "swift", "build", "-c", "release", "--disable-sandbox"
     bin.install ".build/release/ssap"
-  end
-
-  def post_install
-    ohai "Run 'ssap install' to set up the daemon and screenshot location"
   end
 
   test do
